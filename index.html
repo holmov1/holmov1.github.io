@@ -7,102 +7,138 @@
 <meta name="google-site-verification" content="tNOSgizUALwR36Yzan7293q6v_k9ZuVL3Mp7zv2SZHw" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
-<div class="top-line"></div>
+<div class="page-rule-top" aria-hidden="true"></div>
 
 <header class="header">
-  <img src="assets/2.svg" alt="creature 1" width="250vw" class="rotate90 header-creature header-creature-left">
+  <img src="assets/2.svg" alt="" aria-hidden="true" class="header-creature header-creature-left">
   <div class="header-main">
     <h1 class="site-title">Ali Holmov</h1>
-    <nav class="header-links">
+    <nav class="header-links" aria-label="Primary links">
       <a href="assets/cv.pdf" target="_blank" rel="noopener">CV</a>
+      <span class="nav-sep" aria-hidden="true">·</span>
       <a href="https://www.linkedin.com/in/holmov/" target="_blank" rel="noopener">LinkedIn</a>
+      <span class="nav-sep" aria-hidden="true">·</span>
       <a href="mailto:modus.celarent@gmail.com">Email</a>
     </nav>
   </div>
-  <img src="assets/2.svg" alt="creature 1" width="250vw" class="rotate90 header-creature header-creature-right">
+  <img src="assets/2.svg" alt="" aria-hidden="true" class="header-creature header-creature-right">
 </header>
 
 <main class="container">
 
   <!-- ABOUT -->
-  <section id="about">
-    <div class="section-title">
-      <img src="assets/1.svg" alt="creature 2" width="150vw">
-      About
-    </div>
-    <div class="section-sub"></div>
+  <section id="about" class="section">
+    <header class="section-header">
+      <img src="assets/1.svg" alt="Medieval acrobat marginalia" class="section-creature">
+      <div class="section-heading-group">
+        <h2 class="section-title">About</h2>
+        <div class="section-rule" aria-hidden="true"></div>
+      </div>
+    </header>
 
     <div class="about-text">
-      <img src="assets/photo.jpg" alt="Ali" width="140" style="border-radius: 50%; float: right; margin: 0 0 16px 24px;">
-      <p>Hey, I'm Ali, a CS master's student at <a href="https://www.tum.de">TUM</a>. Currently, I'm interested in how deep learning models represent and structure what they learn. I also like building things. Right now I'm working part-time at <a href="https://www.helmit.org/">Helmit</a> on ML models for online child safety.</p>
-<p> Before that, I did research projects at <a href="https://www.eml-munich.de">EML Munich</a> (user models, belief extraction), <a href="https://xai-lab.net">hessian.AI</a> (knowledge editing) and <a href="https://www.kcl.ac.uk/informatics/research/safe-trusted-ai">King's College London</a> (AI safety), and studied CS at <a href="https://www.uni-marburg.de/en">Marburg</a> & philosophy at Saint Petersburg State University. When I'm not working, I like to swim and fence, read (mostly fiction & poetry), and do jigsaw puzzles or sudoku. I also have a thing for medieval bestiary art, which explains the creatures on this site.</p>
-<p>P.S. I dropped some letters from my surname (Kholmovaia) in 2026 and now use the simplified version.</p>
-
+      <figure class="portrait-frame">
+        <img src="assets/photo.jpg" alt="Ali Holmov" width="152" height="152">
+      </figure>
+      <p class="lead-para">Hey, I'm Ali, a CS master's student at <a href="https://www.tum.de">TUM</a>. Currently, I'm interested in how deep learning models represent and structure what they learn. I also like building things. Right now I'm working part-time at <a href="https://www.helmit.org/">Helmit</a> on ML models for online child safety.</p>
+      <p>Before that, I did research projects at <a href="https://www.eml-munich.de">EML Munich</a> (user models, belief extraction), <a href="https://xai-lab.net">hessian.AI</a> (knowledge editing) and <a href="https://www.kcl.ac.uk/informatics/research/safe-trusted-ai">King's College London</a> (AI safety), and studied CS at <a href="https://www.uni-marburg.de/en">Marburg</a> &amp; philosophy at Saint Petersburg State University. When I'm not working, I like to swim and fence, read (mostly fiction &amp; poetry), and do jigsaw puzzles or sudoku. I also have a thing for medieval bestiary art, which explains the creatures on this site.</p>
+      <p class="postscript">P.S. I dropped some letters from my surname (Kholmovaia) in 2026 and now use the simplified version.</p>
     </div>
   </section>
 
-  <!-- PUBLICATIONS -->
-  <section id="publications">
-    <div class="section-title">
-      <img src="assets/5.svg" alt="creature 3" width="150vw">
-      Publications
-    </div>
-    <div class="section-sub"></div>
+  <!-- PAPERS -->
+  <section id="papers" class="section">
+    <header class="section-header">
+      <img src="assets/5.svg" alt="Medieval rabbit knight on a snail" class="section-creature">
+      <div class="section-heading-group">
+        <h2 class="section-title">Papers</h2>
+        <div class="section-rule" aria-hidden="true"></div>
+      </div>
+    </header>
 
     <div class="cv-block">
-      <div class="cv-item">
-        <div class="cv-role">User Model Extraction via Belief Self-Distillation</div>
-        <div class="cv-detail">A. Holmov, Y. Huang, K. Bykov, Z. Akata. <a href="https://arxiv.org/abs/2609.31603" target="_blank" rel="noopener">Preprint, 2026</a>. <a href="https://github.com/holmov1/bsd-user-models" target="_blank" rel="noopener">Code</a></div>
-      </div>
+      <article class="cv-item">
+        <h3 class="cv-role">User Model Extraction via Belief Self-Distillation</h3>
+        <p class="cv-detail">
+          <span class="author-self">A. Holmov</span>, Y. Huang, K. Bykov, Z. Akata.
+          <span class="cv-links">
+            <a href="https://arxiv.org/abs/2609.31603" target="_blank" rel="noopener" class="venue-link">Preprint, 2026</a>
+            <a href="https://github.com/holmov1/bsd-user-models" target="_blank" rel="noopener" class="tag-link">Code</a>
+          </span>
+        </p>
+      </article>
 
-      <div class="cv-item">
-        <div class="cv-role">One Mask to Rule Them All: On Hidden Facts after Editing and How to Find Them</div>
-        <div class="cv-detail">A. Holmov, P. Youssef, N. Schoots, C. Seifert. <a href="https://aclanthology.org/2026.findings-acl.543/" target="_blank" rel="noopener">Findings of ACL 2026</a>. <a href="https://github.com/holmov1/one-mask-ke" target="_blank" rel="noopener">Code</a></div>
-      </div>
+      <article class="cv-item">
+        <h3 class="cv-role">One Mask to Rule Them All: On Hidden Facts after Editing and How to Find Them</h3>
+        <p class="cv-detail">
+          <span class="author-self">A. Holmov</span>, P. Youssef, N. Schoots, C. Seifert.
+          <span class="cv-links">
+            <a href="https://aclanthology.org/2026.findings-acl.543/" target="_blank" rel="noopener" class="venue-link">Findings of ACL 2026</a>
+            <a href="https://github.com/holmov1/one-mask-ke" target="_blank" rel="noopener" class="tag-link">Code</a>
+          </span>
+        </p>
+      </article>
 
-      <div class="cv-item">
-        <div class="cv-role">The Propensity for Density in Feed-forward Models</div>
-        <div class="cv-detail">N. Schoots, A. Jackson, A. Kholmovaia, P. McBurney, M. Shanahan. <a href="https://arxiv.org/pdf/2410.14461" target="_blank" rel="noopener">ECAI 2024</a>.</div>
-      </div>
+      <article class="cv-item">
+        <h3 class="cv-role">The Propensity for Density in Feed-forward Models</h3>
+        <p class="cv-detail">
+          N. Schoots, A. Jackson, <span class="author-self">A. Kholmovaia</span>, P. McBurney, M. Shanahan.
+          <span class="cv-links">
+            <a href="https://arxiv.org/pdf/2410.14461" target="_blank" rel="noopener" class="venue-link">ECAI 2024</a>
+          </span>
+        </p>
+      </article>
 
-      <div class="cv-item">
-        <div class="cv-role">Challenges for Human Oversight in Detecting System Malfunctions in AI-Assisted Medical Diagnostics</div>
-        <div class="cv-detail">N. Schlicker, C. Tepohl, A. Kholmovaia, N. Steffens, N. van Berkel, A. Mayr, I. Grgic, M. C. Hirsch, M. Langer. <a href="https://www.nature.com/articles/s41746-026-03410-x" target="_blank" rel="noopener">npj Digital Medicine 2026</a>.</div>
-      </div>
+      <article class="cv-item">
+        <h3 class="cv-role">Challenges for Human Oversight in Detecting System Malfunctions in AI-Assisted Medical Diagnostics</h3>
+        <p class="cv-detail">
+          N. Schlicker, C. Tepohl, <span class="author-self">A. Kholmovaia</span>, N. Steffens, N. van Berkel, A. Mayr, I. Grgic, M. C. Hirsch, M. Langer.
+          <span class="cv-links">
+            <a href="https://www.nature.com/articles/s41746-026-03410-x" target="_blank" rel="noopener" class="venue-link">npj Digital Medicine 2026</a>
+          </span>
+        </p>
+      </article>
 
-      <div class="cv-item">
-        <div class="cv-role">Physicians Trust AI Less in Complex Cases, but Rely on It Just as Much</div>
-        <div class="cv-detail">N. Schlicker, N. Steffens, A. Kholmovaia, O. Loukas, L. E. Melms, M. C. Hirsch, M. Langer. <a href="https://psycnet.apa.org/fulltext/2028-45728-001.html" target="_blank" rel="noopener">Technology, Mind, and Behavior 2026</a>.</div>
-      </div>
+      <article class="cv-item">
+        <h3 class="cv-role">Physicians Trust AI Less in Complex Cases, but Rely on It Just as Much</h3>
+        <p class="cv-detail">
+          N. Schlicker, N. Steffens, <span class="author-self">A. Kholmovaia</span>, O. Loukas, L. E. Melms, M. C. Hirsch, M. Langer.
+          <span class="cv-links">
+            <a href="https://psycnet.apa.org/fulltext/2028-45728-001.html" target="_blank" rel="noopener" class="venue-link">Technology, Mind, and Behavior 2026</a>
+          </span>
+        </p>
+      </article>
     </div>
   </section>
 
-  <!-- THOUGHTS -->
-  <section id="thoughts">
-    <div class="section-title">
-      <img src="assets/thougths.svg" alt="creature 4" width="150vw">
-      Thoughts
-    </div>
-    <div class="section-sub"></div>
-
-    <div class="cv-block">
-      <div class="cv-item">
-        <div class="cv-role"><a href="https://holmov1.github.io/who-do-you-think-i-am/">Who do you think I am?</a></div>
-        <div class="cv-detail">A visual essay on the beliefs language models form about their users. 2026.</div>
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <header class="section-header">
+      <img src="assets/thougths.svg" alt="Medieval bird creature marginalia" class="section-creature">
+      <div class="section-heading-group">
+        <h2 class="section-title">Projects</h2>
+        <div class="section-rule" aria-hidden="true"></div>
       </div>
+    </header>
+
+    <div class="thoughts-list">
+      <a href="https://holmov1.github.io/who-do-you-think-i-am/" class="thought-card">
+        <div class="thought-meta">2026</div>
+        <h3 class="thought-title">Who do you think I am?</h3>
+        <p class="thought-desc">Isolating latent belief space of user representations via self-distillation from unlabeled chat data.</p>
+      </a>
     </div>
   </section>
-
 
 </main>
 
-<footer>
-  <div class="ornament">· · ·</div>
-  <p>© 2026</p>
+<footer class="footer">
+  <div class="ornament" aria-hidden="true">❦</div>
+  <p>© 2026 Ali Holmov</p>
 </footer>
 
 </body>
