@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
 <div class="page-rule-top" aria-hidden="true"></div>
@@ -210,7 +210,7 @@
       year: "1957",
       desc: [
         "I was completely captivated by this book when I was working on a uni assignment on medieval political philosophy. Kantorowicz unpacks the medieval idea of the king's two bodies: a body natural that can fall ill and die, and a body politic, which is immortal and incapable of error.",
-        "Over time, this idea moves out of theology and becomes the foundation of the secular state and modern institutions: artificial bodies that never die. You can really feel it in the first season of The Crown, which is essentially built around this tension.",
+        "Over time, this idea moves out of theology and becomes the foundation of the secular state and modern institutions: artificial bodies that never die. I watched The Crown and you can really feel it in the first season, which is essentially built around this tension as they construct Queen Elizabeth II.",
         "At its core, it's the history of how we learned to separate a flawed individual officeholder from the enduring office, a logic that now runs through everything from professors to prime ministers."
       ]
     },
@@ -220,7 +220,14 @@
       subtitle: "Nous n'avons jamais été modernes",
       author: "Bruno Latour",
       year: "1991",
-      desc: "TBA"
+      desc: [
+        "The late 20th century was marked by debates between scientific realists (science uncovers true nature without human bias) and social constructivists (science is the product of human consensus). Latour rejects both and argues that there is no preexisting separation between nature and society. The apparent separation was rooted in modernity and constructed through \"purification\" into:",
+        [
+          "Nature (objective, non-human things studied by science)",
+          "Society/Culture (subjective, human politics and power studied by the humanities)"
+        ],
+        "The main message I liked: scientists do not provide unmediated access to reality; they act as spokespeople for non-humans (e.g., microbes, neural networks, or the ozone layer), much as politicians act as spokespeople for citizens. A claim is objective not because humans were removed from the process, but because of the quality of the translation -- from field sample to instrument, data table, and peer-reviewed paper."
+      ]
     },
     bridle: {
       cover: "assets/books/bridle.jpg",
@@ -228,7 +235,7 @@
       subtitle: "Animals, Plants, Machines: The Search for a Planetary Intelligence",
       author: "James Bridle",
       year: "2022",
-      desc: "TBA"
+      desc: "TBA, after starting this list, decided to reread this :)"
     },
     rodari: {
       cover: "assets/books/rodari.jpg?v=2",
@@ -236,7 +243,10 @@
       subtitle: "Il robot che voleva dormire",
       author: "Gianni Rodari",
       year: "1967",
-      desc: "TBA"
+      desc: [
+        "I first saw this story on an old Soviet filmstrip projector I found in my grandparents' attic. It's a short tale about Caterino, a domestic robot who does everything effortlessly, except the one thing he actually wants: to fall asleep and dream.",
+        "I really liked the world of the tale (spoiler: Caterino goes to jail and then leads domestic robot protests), and in the end, robots learn to sleep and win the right to do it."
+      ]
     }
   };
 
@@ -260,12 +270,22 @@
       fields.title.textContent = b.title;
       fields.subtitle.textContent = b.subtitle || "";
       fields.subtitle.style.display = b.subtitle ? "block" : "none";
-      const paras = Array.isArray(b.desc) ? b.desc : [b.desc];
+      const blocks = Array.isArray(b.desc) ? b.desc : [b.desc];
       fields.desc.innerHTML = "";
-      paras.forEach((text) => {
-        const p = document.createElement("p");
-        p.textContent = text;
-        fields.desc.appendChild(p);
+      blocks.forEach((block) => {
+        if (Array.isArray(block)) {
+          const ul = document.createElement("ul");
+          block.forEach((item) => {
+            const li = document.createElement("li");
+            li.textContent = item;
+            ul.appendChild(li);
+          });
+          fields.desc.appendChild(ul);
+        } else {
+          const p = document.createElement("p");
+          p.textContent = block;
+          fields.desc.appendChild(p);
+        }
       });
       modal.showModal();
     });

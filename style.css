@@ -580,8 +580,18 @@ a {
   color: var(--ink);
 }
 
-.book-modal-desc p + p {
+.book-modal-desc p + p,
+.book-modal-desc ul + p,
+.book-modal-desc p + ul {
   margin-top: 0.75rem;
+}
+
+.book-modal-desc ul {
+  padding-left: 1.25rem;
+}
+
+.book-modal-desc li + li {
+  margin-top: 0.35rem;
 }
 
 /* ─── Footer / Colophon ────────────────────────────── */
